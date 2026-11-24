@@ -1,0 +1,97 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аксессуары — Studio Minimal</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <div class="logo"><a href="index.html">Studio Minimal</a></div>
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+     <a href="favorites.html">Favorites</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <a href="auth.html" class="login-btn">Войти</a>
+    </div>
+  </header>
+  <main class="product-detail-container">
+    <div class="product-gallery">
+  <div class="gallery-item"><img src="{% static '2.jpg' %}" alt="Аксессуары - Вид 1"></div>
+    <div class="gallery-item"><img src="{% static '11.jpg' %}" alt="Аксессуары - Вид 2"></div>
+      <div class="gallery-item"><img src="{% static '17.png' %}" alt="Аксессуары - Вид 3"></div>
+      <div class="gallery-item"><img src="{% static '2.jpg' %}" alt="Аксессуары - Вид 4"></div>
+    </div>
+    <div class="product-info-sidebar">
+      <div class="product-header-row">
+        <h1 class="product-title">Кольцо Minimal</h1>
+       <div class="product-actions-top">
+          <button class="icon-btn" title="В избранное">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+        </button>
+          <button class="icon-btn" title="Поделиться">
+       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+       <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="product-detail-price">$50</div>
+      <p class="product-description"></p>
+      <span class="option-label">Size</span>
+      <div class="size-selector">
+        <button class="size-btn active">S</button>
+      <button class="size-btn">M</button>
+        <button class="size-btn">L</button>
+      </div>
+
+      <div class="purchase-row">
+        <button class="add-to-cart-btn" id="addToCartBtn">Add to Cart - $99</button>
+        <div class="quantity-control-wrap">
+        <span class="option-label">Quantity</span>
+     <div class="quantity-selector">
+        <button class="qty-btn" id="qtyMinus">&minus;</button>
+        <input type="text" value="1" readonly class="qty-input" id="qtyInput">
+            <button class="qty-btn" id="qtyPlus">&plus;</button>
+       </div>
+        </div>
+      </div> 
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="newsletter-block">
+        <h3 class="newsletter-title">Sign up for our newsletter</h3>
+        <p class="newsletter-sub">Be the first to know about our special offers, news, and updates.</p>
+       <form class="subscribe-form" onsubmit="event.preventDefault();">
+          <input type="email" placeholder="Email Address">
+      <button type="submit">SIGN UP</button>
+        </form>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+         <ul>
+           <li><a href="index.html">Studio Minimal</a></li>
+        <li><a href="shop.html">Shop</a></li>
+          <li><a href="favorites.html">Favorites</a></li>
+            <li><a href="auth.html">Login</a></li>
+         </ul>
+     </div>
+      </div>
+    </div>
+    <div class="copyright">
+      COPYRIGHTS WEBSITE.COM. ALL RIGHTS RESERVED
+    </div>
+  </footer>
+  <script src="{% static 'main.js' %}"></script>
+</body>
+</html>

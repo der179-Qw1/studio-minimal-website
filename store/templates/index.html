@@ -1,0 +1,125 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Minimal</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <div class="logo"><a href="index.html">Studio Minimal</a></div>
+      <nav class="nav">
+      <a href="shop.html">Shop</a>
+        <a href="favorites.html">Favorites</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <a href="auth.html" class="login-btn">Войти</a>
+    </div>
+  </header>
+  <section class="hero-slider">
+    <button class="slider-arrow prev-arrow">&#10094;</button>
+    <div class="slider-container">
+      <div class="slide active">
+        <img src="" alt="Слайд 1">
+    </div>
+      <div class="slide">
+        <img src="" alt="Слайд 2">
+      </div>
+      <div class="slide">
+        <img src="" alt="Слайд 3">
+     </div>
+    </div>
+    <button class="slider-arrow next-arrow">&#10095;</button>
+  </section>
+  <section class="section">
+    <h2 class="section-title">Categories</h2>
+    <p class="section-subtitle">Откройте для себя базовые предметы гардероба для любого случая</p>
+    <a href="shop.html" class="btn-main">Shop</a>
+    <div class="grid grid-3 categories-grid">
+      <div class="card">
+        <div class="img-box square">
+          <img src="1.jpg" alt="Верхняя одежда">
+       </div>
+        <h3 class="card-title-center">Верхняя одежда</h3>
+    </div>
+      <div class="card">
+        <div class="img-box square">
+          <img src="3.jpg" alt="Трикотаж">
+      </div>
+        <h3 class="card-title-center">Трикотаж</h3>
+      </div>
+    <div class="card">
+        <div class="img-box square">
+       <img src="2.jpg" alt="Аксессуары">
+    </div>
+    <h3 class="card-title-center">Аксессуары</h3>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2 class="section-title">Products</h2>
+    <p class="section-subtitle">Избранные товары из нашей основной коллекции</p>
+    <a href="shop.html" class="btn-main">Shop All</a>
+    <div class="grid grid-3 products-grid">
+      <div class="card">
+      <div class="img-box square">
+         <img src="12.png" alt="Кожаная куртка">
+      </div>
+        <div class="card-info">
+      <p class="card-name">Кожаная куртка</p>
+          <p class="card-price">180$</p>
+       </div>
+      </div>
+     <div class="card">
+        <div class="img-box square">
+        <img src="14.png" alt="Брюки Classic">
+     </div>
+        <div class="card-info">
+         <p class="card-name">Брюки Classic</p>
+        <p class="card-price">120$</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="img-box square">
+         <img src="15.png" alt="Свитер Minimal">
+     </div>
+        <div class="card-info">
+      <p class="card-name">Свитер Minimal</p>
+       <p class="card-price">95$</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="newsletter-block">
+      <h3 class="newsletter-title">Sign up for our newsletter</h3>
+   <p class="newsletter-sub">Be the first to know about our special offers, news, and updates.</p>
+      <form class="subscribe-form" onsubmit="event.preventDefault();">
+      <input type="email" placeholder="Email Address">
+    <button type="submit">SIGN UP</button>
+        </form>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+   <h4>Navigation</h4>
+        <ul>
+         <li><a href="index.html">Studio Minimal</a></li>
+        <li><a href="shop.html">Shop</a></li>
+      <li><a href="favorites.html">Favorites</a></li>
+            <li><a href="auth.html">Login</a></li>
+          </ul>
+     </div>
+      </div>
+    </div>
+    <div class="copyright">
+      COPYRIGHTS WEBSITE.COM. ALL RIGHTS RESERVED
+    </div>
+  </footer>
+  <script src="{% static 'main.js' %}"></script>
+</body>
+</html>

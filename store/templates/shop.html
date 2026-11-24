@@ -1,0 +1,127 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Studio Minimal</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <div class="logo"><a href="index.html">Studio Minimal</a></div>
+      <nav class="nav">
+        <a href="shop.html" class="active">Shop</a>
+       <a href="favorites.html">Favorites</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <a href="auth.html" class="login-btn">Войти</a>
+    </div>
+  </header>
+  <section class="shop-header">
+    <h1>Shop</h1>
+  </section>
+  <div class="shop-container">
+    <aside class="filters-sidebar">
+      <div class="filters-title">
+        <span>Filters</span>
+        <a href="#" class="clear-filters" id="clearFilters">Clear filters</a>
+      </div>
+      <div class="filter-group">
+        <div class="filter-group-title">Categories</div>
+    <ul class="filter-list">
+          <li class="filter-item">
+           <input type="checkbox" id="cat-acc" class="category-checkbox" value="accessories">
+            <label for="cat-acc">Аксессуары</label>
+       </li>
+          <li class="filter-item">
+         <input type="checkbox" id="cat-outer" class="category-checkbox" value="outerwear">
+            <label for="cat-outer">Верхняя одежда</label>
+          </li>
+          <li class="filter-item">
+            <input type="checkbox" id="cat-sweaters" class="category-checkbox" value="sweaters">
+          <label for="cat-sweaters">Свитеры</label>
+          </li>
+        </ul>
+      </div>
+    </aside>
+    <main class="catalog-content">
+      <div class="catalog-toolbar">
+        <div id="productCount">Showing 3 Products</div>
+        <div>
+          Sort By:
+          <select class="sort-select" id="sortSelect">
+       <option value="popular">Popular</option>
+     <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid grid-3" id="productsGrid">
+        <div class="card" data-category="accessories" data-price="50">
+      <a href="accessories.html" class="product-link">
+            <div class="img-box square">
+            <img src="{% static '2.jpg' %}" alt="Кольцо Minimal">
+            </div>
+            <div class="card-info">
+              <p class="card-name">Кольцо Minimal</p>
+            <p class="card-price">50\$</p>
+            </div>
+          </a>
+        </div>
+        <div class="card" data-category="outerwear" data-price="199">
+          <a href="#" class="product-link">
+            <div class="img-box square">
+              <img src="1.jpg" alt="Верхняя одежда">
+            </div>
+          <div class="card-info">
+              <p class="card-name">Верхняя одежда</p>
+             <p class="card-price">199\$</p>
+            </div>
+          </a>
+        </div>
+        <div class="card" data-category="sweaters" data-price="149">
+          <a href="#" class="product-link">
+         <div class="img-box square">
+             <img src="3.jpg" alt="Свитеры">
+            </div>
+        <div class="card-info">
+              <p class="card-name">Свитеры</p>
+         <p class="card-price">149\$</p>
+            </div>
+    </a>
+        </div>
+      </div>
+    </main>
+  </div>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="newsletter-block">
+        <h3 class="newsletter-title">Sign up for our newsletter</h3>
+        <p class="newsletter-sub">Be the first to know about our special offers, news, and updates.</p>
+     <form class="subscribe-form" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="Email Address">
+     <button type="submit">SIGN UP</button>
+        </form>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Studio Minimal</a></li>
+        <li><a href="shop.html">Shop</a></li>
+       <li><a href="favorites.html">Favorites</a></li>
+           <li><a href="auth.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      COPYRIGHTS WEBSITE.COM. ALL RIGHTS RESERVED
+    </div>
+  </footer>
+  <script src="{% static 'main.js' %}"></script>
+</body>
+</html>

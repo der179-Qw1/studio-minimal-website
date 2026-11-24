@@ -1,0 +1,77 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Studio Minimal</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <header class="header">
+  <div class="header-left">
+    <div class="logo"><a href="index.html">Studio Minimal</a></div>
+    <nav class="nav">
+      <a href="shop.html">Shop</a>
+   <a href="favorites.html">Favorites</a>
+    </nav>
+  </div>
+  <div class="header-right">
+    <a href="auth.html" class="login-btn">Войти</a>
+  </div>
+</header>
+  <main class="auth-page">
+  <div class="auth-box">
+      <h1 class="auth-title" id="authTitle">Вход</h1>
+  <div class="auth-tabs">
+        <button type="button" class="auth-tab active" id="tabLogin">Login</button>
+       <button type="button" class="auth-tab" id="tabRegister">Register</button>
+  </div>
+      <p class="auth-error" id="authMsg"></p>
+  <form class="auth-form active" id="loginForm">
+        <input type="email" id="loginEmail" class="auth-input" placeholder="Email" required>
+        <input type="password" id="loginPassword" class="auth-input" placeholder="Пароль" required>
+    <label class="auth-remember">
+       <input type="checkbox" id="rememberMe">
+          <span>Запомнить меня</span>
+        </label>
+  <button type="submit" class="auth-btn">Войти</button>
+      </form>
+      <form class="auth-form" id="registerForm">
+      <input type="text" id="regName" class="auth-input" placeholder="Имя" required>
+        <input type="email" id="regEmail" class="auth-input" placeholder="Email" required>
+       <input type="password" id="regPassword" class="auth-input" placeholder="Пароль" required minlength="4">
+        <input type="password" id="regConfirm" class="auth-input" placeholder="Повторите пароль" required minlength="4">
+      <button type="submit" class="auth-btn">Зарегистрироваться</button>
+      </form>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="newsletter-block">
+     <h3 class="newsletter-title">Sign up for our newsletter</h3>
+      <p class="newsletter-sub">Be the first to know about our special offers, news, and updates.</p>
+        <form class="subscribe-form" onsubmit="event.preventDefault();">
+      <input type="email" placeholder="Email Address">
+      <button type="submit">Sign Up</button>
+        </form>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Studio Minimal</a></li>
+            <li><a href="shop.html">Shop</a></li>
+         <li><a href="favorites.html">Favorites</a></li>
+        <li><a href="auth.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      COPYRIGHTS WEBSITE.COM. ALL RIGHTS RESERVED
+    </div>
+  </footer>
+  <script src="{% static 'main.js' %}"></script>
+</body>
+</html>

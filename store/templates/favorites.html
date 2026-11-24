@@ -1,0 +1,57 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorites — Studio Minimal</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <div class="logo"><a href="index.html">Studio Minimal</a></div>
+      <nav class="nav">
+        <a href="shop.html">Shop</a>
+    <a href="favorites.html" class="active">Favorites</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <a href="auth.html" class="login-btn">Войти</a>
+    </div>
+  </header>
+  <section class="section">
+    <h1 class="section-title">Favorites</h1>
+ <p class="section-subtitle">Сохраненные товары из нашей основной коллекции для быстрого доступа</p>
+    <a href="shop.html" class="btn-main">Shop All</a>
+    <div class="grid grid-3" id="favoritesGrid"></div>
+  </section>
+  <footer class="footer">
+    <div class="footer-top">
+     <div class="newsletter-block">
+        <h3 class="newsletter-title">Sign up for our newsletter</h3>
+     <p class="newsletter-sub">Be the first to know about our special offers, news, and updates.</p>
+        <form class="subscribe-form" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="Email Address">
+          <button type="submit">SIGN UP</button>
+       </form>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+       <li><a href="index.html">Studio Minimal</a></li>
+         <li><a href="shop.html">Shop</a></li>
+        <li><a href="favorites.html">Favorites</a></li>
+         <li><a href="auth.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      COPYRIGHTS WEBSITE.COM. ALL RIGHTS RESERVED
+    </div>
+  </footer>
+  <script src="{% static 'main.js' %}"></script>
+</body>
+</html>
