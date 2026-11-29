@@ -91,7 +91,7 @@ const addToCartBtn = document.getElementById('addToCartBtn');
       favs = favs.filter(f => f.title !== 'Кольцо Minimal');
        favBtnOnProduct.classList.remove('active');
       } else {
-   favs.push({ id: 'fav-' + Date.now(), title: 'Кольцо Minimal', price: unitPrice, image: '2.jpg', url: 'accessories.html' });
+   favs.push({ id: 'fav-' + Date.now(), title: 'Кольцо Minimal', price: unitPrice, image: '/static/2.jpg', url: 'accessories.html' });
         favBtnOnProduct.classList.add('active');
       }
       localStorage.setItem('studioMinimalFavorites', JSON.stringify(favs));

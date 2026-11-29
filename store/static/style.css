@@ -721,7 +721,6 @@ body {
   letter-spacing: 0.8px;
 }
 
-/* 2560px (широкоформатные мониторы) */
 @media (min-width: 2200px) {
   .section,
   .shop-container,
@@ -738,7 +737,6 @@ body {
   }
 }
 
-/* 1200px (ноутбуки) */
 @media (max-width: 1280px) {
   .section,
   .shop-container,
@@ -759,7 +757,6 @@ body {
   }
 }
 
-/* 960px (планшеты и небольшие экраны) */
 @media (max-width: 1024px) {
   .section {
     margin: 60px auto 30px;
@@ -791,7 +788,6 @@ body {
   }
 }
 
-/* Переход на мобильную сетку */
 @media (max-width: 768px) {
   .grid-3,
   .shop-container .grid-3,
@@ -813,7 +809,6 @@ body {
   }
 }
 
-/* 375px (смартфоны) */
 @media (max-width: 480px) {
   .header {
     padding: 14px 16px;
